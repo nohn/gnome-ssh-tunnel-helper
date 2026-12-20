@@ -1,0 +1,24 @@
+# Configuration template for GNOME SSH Tunnel Helper
+# Copy this file to config.py and customize it for your environment.
+
+# List of SSH hosts to check and connect to (one will be selected at random when connecting)
+HOSTS = [
+    "portal1.example.com",
+    "portal2.example.com",
+]
+
+# Status check interval in seconds
+INTERVAL = 5
+
+# Dictionary of local tunnels to monitor: {"Display Name": local_port}
+TUNNELS = {
+    "HTTP Proxy": 53128,
+    "IMAPS": 53993,
+    "SMTPS": 53465,
+}
+
+# Display name for the portal / service shown in the menu
+APP_NAME = "Portal"
+
+# Unique identifier for the AppIndicator
+APP_INDICATOR_ID = "ssh-tunnel-helper"

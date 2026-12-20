@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SSH Tunnel Helper
+Comment=Monitor and manage SSH tunnels
+Exec=/path/to/gnome-ssh-tunnel-helper/gnome-ssh-tunnel-helper.py
+Terminal=false
+Icon=network-transmit-receive
+Categories=Network;Utility;
+X-GNOME-Autostart-enabled=true
